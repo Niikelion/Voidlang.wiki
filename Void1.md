@@ -1,5 +1,5 @@
 # Draft for Void language specification
 
 ## Language
-* Basic concepts
+* [Basic concepts](https://github.com/Niikelion/Voidlang/wiki/Basic-Concepts)
 * Keywords
