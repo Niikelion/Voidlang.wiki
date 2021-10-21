@@ -1,0 +1,1 @@
+Draft for Void language specification
