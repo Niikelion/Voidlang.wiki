@@ -1,1 +1,5 @@
-Draft for Void language specification
+# Draft for Void language specification
+
+## Language
+* Basic concepts
+* Keywords
