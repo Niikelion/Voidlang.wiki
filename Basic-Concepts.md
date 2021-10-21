@@ -1,9 +1,9 @@
 # Basic concepts
 A Void module is collection of text files that contain declarations and may contain additional preprocessing information.
 
-A Void program is collection of modules. It can converted to executable program or library by compiler.
+A Void program is collection of modules. It can be converted to executable program or library by the compiler.
 
-Spetial words, also known as keywords have spetial meaning and cannot be used as entity identifiers.
+Spetial words, also known as keywords have spetial meaning in Void syntax and cannot be used as entity identifiers.
 
 The entities in Void are: values, references, direct references, objects, functions, types, members, enumerators and namespaces.
 
